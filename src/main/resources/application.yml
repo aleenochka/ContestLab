@@ -1,0 +1,16 @@
+server:
+  port: 7241
+
+spring:
+  application:
+    name: ContestLab
+
+#logging:
+#  level:
+#    org:
+#      springframework:
+#        security: DEBUG
+
+data:
+  root:
+    path: D:\Stuff\Development\JDA\ServerSaves\Data_unkn
